@@ -6,6 +6,9 @@ Construo soluções com IA e cuido da segurança desde o desenho. São mais de 1
 (Java, .NET, Node.js, React Native). Também sou professor de Análise e Desenvolvimento de Sistemas, palestrante
 e eterno aprendiz: sempre à procura de novos conhecimentos e desafios.
 
+🤝 **Contribuidor open source há 10 anos:** 7º maior contribuidor do [roBrowserLegacy](https://github.com/MrAntares/roBrowserLegacy) (466★)
+e [68 pull requests aceitos](https://github.com/search?q=is%3Apr+author%3AFranciscoWallison+is%3Amerged+-user%3AFranciscoWallison&type=pullrequests) em projetos de outras pessoas.
+
 *Tech Lead building AI-powered software with security by design · 10+ years in web, mobile and back-end · teacher, speaker and lifelong learner.*
 
 ### Projetos em destaque
