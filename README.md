@@ -1,46 +1,28 @@
-## 👋  Hy, my name is Francisco Wallison:
+## Olá, eu sou o Francisco Wallison 👋
 
-I hold a degree in Information Systems and boast over 10 years of experience as a developer specializing in back-end development. Throughout my career, I have successfully designed and maintained a variety of web applications using a diverse set of technologies and frameworks, including HTML, CSS, JavaScript, React-Native, Vue, React, PHP, C#, .NET, Laravel, Node.js, SQL Server, MySQL, MariaDB, and other frameworks. As a dedicated professional, I am also proud to mention that I am currently a professor in the field of Analysis and Systems Development, contributing my expertise to the education of aspiring developers.
-_______________________
-## About Me
+**Tech Lead | IA aplicada e agentes de IA | Arquitetura de software | Segurança de aplicações**
 
-🌎 I'm from Fortaleza,CE - Brazil
+Construo soluções com IA e cuido da segurança desde o desenho. São mais de 10 anos em web, mobile e back-end
+(Java, .NET, Node.js, React Native). Também sou professor de Análise e Desenvolvimento de Sistemas, palestrante
+e eterno aprendiz: sempre à procura de novos conhecimentos e desafios.
 
-🎮 I like to play, animes and video games
+*Tech Lead building AI-powered software with security by design · 10+ years in web, mobile and back-end · teacher, speaker and lifelong learner.*
 
-❤️ I love travelling 🛫🛬
+### Projetos em destaque
 
-## Social Networks
+| Projeto | O que mostra |
+|---|---|
+| [cyberradar](https://github.com/FranciscoWallison/cyberradar) | Radar de vulnerabilidades em português: prioriza CVEs com KEV + EPSS + CVSS e resume com IA, custo zero ([ver no ar](https://franciscowallison.github.io/cyberradar/)) |
+| [sisfin-modernizacao](https://github.com/FranciscoWallison/sisfin-modernizacao) | Modernização de legado com agentes de IA e Spec-Driven Development, com paridade de regras verificada |
+| [estudo-portal-parceiro](https://github.com/FranciscoWallison/estudo-portal-parceiro) | Arquitetura para white-label, RBAC, rollout com kill-switch e testes A/B em um só código |
+| [LocalHost-AI](https://github.com/FranciscoWallison/LocalHost-AI) | Assistente de IA 100% local (Ollama + CUDA) com RAG e revisão OWASP |
+| [Microsserviços](https://github.com/FranciscoWallison/Desenvolvimento-de-aplicacoes-com-Microsservicos) | Série didática de desenvolvimento com microsserviços |
 
-[Profile-codetrace](https://codetrace.com/users/FranciscoWallison)
+### Formação recente
+- Harvard Kennedy School Executive Education — *AI in Action* (2026)
+- Cursos de segurança da informação e preparação para a CompTIA Security+
 
-[Profile-codersrank](https://profile.codersrank.io/user/franciscowallison/)
+### Contato
+[LinkedIn](https://www.linkedin.com/in/wallison-francisco/) · [YouTube](https://www.youtube.com/user/franciscowallison) · [Docker Hub](https://hub.docker.com/u/chicowall)
 
-[Linkedin](https://www.linkedin.com/in/wallison-francisco)
-
-[Youtube](https://www.youtube.com/channel/UCg7y9gwz_X-APd66kqs5sMg)
-
-[Docker-hub](https://hub.docker.com/u/chicowall)
-
-[Artstation 3D](https://franciscowallison8.artstation.com)
-
-discord: CHICOWALL#1120
-
-## [Musicas de IA](https://suno.com/@franciscowallison)
-1 Bug em loop#
-
-
-
-
-https://github.com/FranciscoWallison/FranciscoWallison/assets/19413241/188b8dd3-d075-4ee2-8a43-cccb54f04b7f
-
-
-
-<img src="https://www.codewars.com/users/FranciscoWallison/badges/micro" width="200" />
-
-## Statistics
-<p align="center">
-    <img align="left"  src="https://github-readme-streak-stats.herokuapp.com/?user=FranciscoWallison&theme=midnight-purple&count_private=true&show_icons=true&title_color=6e40c9&icon_color=6e40c9&line_height=20"/>
-</p>
-
-<br/>
+<sub>Fora do código: games, animes, viagens e [música feita com IA](https://suno.com/@franciscowallison).</sub>
